@@ -1,0 +1,6 @@
+# textdomain: item_scanner
+
+Item Scanner=
+No block in sight.=
+unknown=
+Block: @1 | Facing: @2=

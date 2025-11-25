@@ -1,0 +1,6 @@
+# textdomain: item_scanner
+
+Item Scanner=Item Untersucher
+No block in sight.=Kein Block in Sichtweite.
+unknown=unbekannt
+Block: @1 | Facing: @2=Block: @1 | Blickrichtung: @2
